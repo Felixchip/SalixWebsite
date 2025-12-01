@@ -1,6 +1,8 @@
 import { Navbar } from "@/components/ui/navbar";
 import { Hero } from "@/components/ui/hero";
 import { DashboardPreview } from "@/components/ui/dashboard-preview";
+import { TrustedBy } from "@/components/ui/trusted-by";
+import { Features } from "@/components/ui/features";
 
 export default function Home() {
   return (
@@ -9,6 +11,8 @@ export default function Home() {
       <main>
         <Hero />
         <DashboardPreview />
+        <TrustedBy />
+        <Features />
       </main>
       
       {/* Right Side Floating Decoration - Chart Scale */}
